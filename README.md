@@ -65,20 +65,6 @@ notebooks/
 * Real-time prediction
 * News sentiment analysis
 * Transformer-based models
-## 📸 Project Screenshots
-
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
-
-### Moving Average Analysis
-![Moving Average](screenshots/moving_average.png)
-
-### Training Loss
-![Training Loss](screenshots/training_loss.png)
-
-### Stock Price Prediction
-![Prediction](screenshots/prediction_graph.png)
-
 ---
 
 ## Author
